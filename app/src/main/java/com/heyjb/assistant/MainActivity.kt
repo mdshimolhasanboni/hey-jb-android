@@ -39,6 +39,7 @@ class MainActivity : Activity() {
         val startButton = Button(this).apply {
             text = "Start Assistant"
             textSize = 16f
+
             setOnClickListener {
                 subtitle.text = "Hey JB is ready!"
             }
